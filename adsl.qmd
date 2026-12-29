@@ -469,4 +469,6 @@ part2 <- cross_join(part1, mhcat_part)
 part3 <- part2 |>
   bind_rows(all_parts)
 part3
+
+write.xlsx(part3, "ADMH.xlsx")
 ```
